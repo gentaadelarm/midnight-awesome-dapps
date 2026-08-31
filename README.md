@@ -108,6 +108,7 @@ _Tools that help other devs build, test, deploy, or index_
 - [Pintent](https://github.com/0xAtelerix/pintent) - Cross-chain bridge from Midnight to EVM and non-EVM chains using an intent-based solver model
 - [SilentBid](https://github.com/efekrbas/midnight-sealed-bid-marketplace) - A zero-knowledge sealed-bid marketplace where bids stay private until settlement.
 - [SilentLedger](https://github.com/bytewizard42i/SilentLedger) - A privacy-preserving verified orderbook dApp
+- [USDM Transfer](https://github.com/gentaadelarm/usdm-transfer-frontend) - A cross-chain transfer DApp for native USDM, enabling USDM to move natively between Cardano and Midnight through VIA.
 
 ## Identity & Privacy
 
